@@ -3,12 +3,12 @@
 
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=header&color=0:0D1117,100:1F6FEB" />
 
-  <h1>Hola, soy Patrick 👋</h1>
+  <h1>Hi, I'm Patrick. 👋</h1>
 
-  <h3>Ingeniería en Informática | Desarrollo de Software</h3>
+  <h3>Computer Engineering | Software Development</h3>
 
   <p>
-    Desarrollo de software · Inteligencia Artificial · Tecnología
+    Software Development · Artificial Intelligence · Technology
   </p>
 
   <a href="https://github.com/Pat0men">
@@ -19,34 +19,34 @@
 
 <br>
 
-## Sobre mí
+## About me
 
-Soy **ingeniero informático** con conocimientos en desarrollo de software, inteligencia artificial, bases de datos, infraestructura tecnológica y ciberseguridad.
+I am a **computer engineer** with expertise in software development, artificial intelligence, databases, technological infrastructure, and cybersecurity.
 
-Me interesa diseñar y desarrollar soluciones que integren diferentes tecnologías para resolver problemas reales. Cuento con experiencia en desarrollo web, programación backend, análisis de datos, redes y servicios Cloud.
+I am interested in designing and developing solutions that integrate various technologies to solve real-world problems. I have experience in web development, backend programming, data analysis, networking, and cloud services.
 
-Disfruto aprender nuevas herramientas, explorar distintas áreas de la informática y enfrentar desafíos que me permitan seguir creciendo profesionalmente.
+I enjoy learning new tools, exploring different areas of computer science, and taking on challenges that allow me to continue growing professionally.
 
 ---
 
 
 
-## Tecnologías y herramientas
+## Technologies and tools
 
-### Lenguajes
+### Languages
 
 <p>
   <img src="https://skillicons.dev/icons?i=python,js,ts,php,cpp,r,dart&theme=dark" alt="Lenguajes de programación" />
   <img src="https://go-skill-icons.vercel.app/api/icons?i=sql&theme=dark" alt="SQL" />
 </p>
 
-### Desarrollo de software
+### Software development
 
 <p>
   <img src="https://skillicons.dev/icons?i=react,fastapi,django,flask,flutter,html,css,bootstrap&theme=dark" alt="Desarrollo de software" />
 </p>
 
-### Bases de datos e inteligencia artificial
+### Databases and artificial intelligence
 
 <p>
   <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,tensorflow,sklearn,opencv&theme=dark" alt="Bases de datos e inteligencia artificial" />
@@ -54,7 +54,7 @@ Disfruto aprender nuevas herramientas, explorar distintas áreas de la informát
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/keras/keras-original.svg" width="48" height="48" alt="Keras" />
 </p>
 
-### Infraestructura y herramientas
+### Infrastructure and tools
 
 <p>
   <img src="https://skillicons.dev/icons?i=git,github,docker,aws,linux,vscode,postman&theme=dark" alt="Infraestructura y herramientas" />
@@ -68,7 +68,7 @@ Disfruto aprender nuevas herramientas, explorar distintas áreas de la informát
 
 ---
 
-## Contacto
+## my contacts
 
 <div align="center">
 
